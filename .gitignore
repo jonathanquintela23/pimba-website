@@ -36,6 +36,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local db
+*.db
+*.db-journal
+
+# uploaded files (use cloud storage in production)
+/public/uploads/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
