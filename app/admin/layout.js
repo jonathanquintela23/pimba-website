@@ -18,6 +18,7 @@ export default function AdminLayout({ children }) {
     { href: '/admin', label: 'Dashboard', icon: '◈' },
     { href: '/admin/products', label: 'Products', icon: '◉' },
     { href: '/admin/articles', label: 'Articles', icon: '◆' },
+    { href: '/admin/orders', label: 'Orders', icon: '◇' },
   ]
 
   return (
